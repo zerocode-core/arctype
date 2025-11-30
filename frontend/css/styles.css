@@ -1,0 +1,30 @@
+:root{
+  --bg:#0b0b0b;
+  --surface:#0f0f13;
+  --silver:#bfc5cb;
+  --accent:#9aa0a6;
+  --glass: rgba(255,255,255,0.03);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;color:var(--silver);background:linear-gradient(180deg,#060606,#0d0d0f);}
+a{color:var(--silver);text-decoration:none}
+.site-header{position:fixed;top:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;backdrop-filter:blur(6px);z-index:40}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{height:36px;filter:drop-shadow(0 6px 16px rgba(0,0,0,0.6))}
+.nav a{margin-left:18px;color:var(--accent);font-weight:500}
+.hero{position:relative;height:70vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#hero-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-content{position:relative;z-index:10;text-align:center;backdrop-filter:blur(6px);padding:28px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01))}
+.hero h1{font-size:56px;margin:0;color:#fff;letter-spacing:1px}
+.hero p{margin:6px 0 18px;color:var(--accent)}
+.cta{display:inline-block;padding:10px 18px;border-radius:8px;background:linear-gradient(90deg,#dfe6eb22,#ffffff11);border:1px solid rgba(255,255,255,0.04);color:var(--silver)}
+.section{padding:80px 28px;max-width:1100px;margin:0 auto}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--surface);padding:18px;border-radius:10px;box-shadow:0 6px 30px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.02)}
+.resume-card{background:var(--surface);padding:18px;border-radius:10px;white-space:pre-wrap}
+.contact-form{display:flex;flex-direction:column;gap:10px;max-width:620px}
+.contact-form input,.contact-form textarea{padding:12px;background:var(--glass);border:1px solid rgba(255,255,255,0.03);color:var(--silver);border-radius:8px}
+.contact-form button{padding:12px;border-radius:8px;border:none;background:linear-gradient(90deg,#cfcfcf33,#ffffff11);color:white;cursor:pointer}
+.site-footer{padding:18px;text-align:center;color:var(--accent);opacity:0.9}
+@media (max-width:800px){.hero h1{font-size:36px}}
